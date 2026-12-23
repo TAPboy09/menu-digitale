@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="it">
 
@@ -17,15 +16,16 @@
     <div class="menu-bg-layer active" id="menu-bg-a"></div>
     <div class="menu-bg-layer" id="menu-bg-b"></div>
   </div>
-  
+
   <header>
     <img class="brandlogo" src="img/logo.png" alt="Logo D'Acaja Pancaffè">
     <h1 class="brandname">D'Acaja Pancaffè</h1>
     <div class="tagline">Il piacere di ogni momento</div>
-    <p class="headernote">Scegli i tuoi prodotti, aggiungili al carrello e invia l'ordine direttamente al nostro locale.</p>
+    <p class="headernote">Scegli i tuoi prodotti, aggiungili al carrello e invia l'ordine direttamente al nostro locale.
+    </p>
   </header>
 
-  
+
   <div class="sticky" id="sticky-bar">
     <nav class="tabs" aria-label="Categorie del menu">
       <button type="button" class="tab active" data-cat="tutti" aria-pressed="true">Tutti</button>
@@ -53,22 +53,39 @@
       <div id="cartitems" class="cartempty">Il carrello è vuoto. Aggiungi i tuoi prodotti preferiti!</div>
       <div class="total"><span>Totale</span><span id="total">€ 0,00</span></div>
 
+
       <div class="fields">
+
         <div>
           <label for="customer">Nome</label>
           <input id="customer" type="text" autocomplete="name" placeholder="Il tuo nome">
         </div>
+
         <div>
+          <label for="order-type">Tipo di ordine</label>
+          <select id="order-type">
+            <option value="">Seleziona modalità</option>
+            <option value="Tavolo">Consumo al tavolo</option>
+            <option value="Asporto">Asporto</option>
+          </select>
+        </div>
+
+        <div id="table-field" hidden>
           <label for="table">Numero tavolo</label>
           <select id="table">
             <option value="">Seleziona tavolo</option>
           </select>
         </div>
+
+        
+
       </div>
 
-      <textarea id="notes" placeholder="Note o richieste (facoltativo)" aria-label="Note o richieste facoltative"></textarea>
 
-      
+      <textarea id="notes" placeholder="Note o richieste (facoltativo)"
+        aria-label="Note o richieste facoltative"></textarea>
+
+
       <div id="form-error" class="form-error" role="alert" aria-live="polite" hidden></div>
 
       <div class="actions">
@@ -76,18 +93,22 @@
         <button class="send sms" type="button" id="send-sms-btn">Invia ordine via SMS</button>
       </div>
 
-      <p class="availability-notice"><strong>Disponibilità prodotti:</strong> un prodotto potrebbe non essere più disponibile; in quel caso un commesso ti manderà un messaggio o verrà al tavolo per chiedere con cosa sostituirlo.</p>
+      <p class="availability-notice"><strong>Disponibilità prodotti:</strong> un prodotto potrebbe non essere più
+        disponibile; in quel caso un commesso ti manderà un messaggio o verrà al tavolo per chiedere con cosa
+        sostituirlo.</p>
 
-      <p class="availability-notice"><strong>Tempi di attesa:</strong> i tempi di attesa variano in base alla quantità di clienti nel negozio.</p>
+      <p class="availability-notice"><strong>Tempi di attesa:</strong> i tempi di attesa variano in base alla quantità
+        di clienti nel negozio.</p>
 
       <p class="smallprint">Il riepilogo completo verrà inserito automaticamente nel messaggio WhatsApp o SMS. Controlla
-        l'ordine e premi “Invia” nell'app che si apre. Allergeni e disponibilità possono variare: chiedi al personale.</p>
+        l'ordine e premi “Invia” nell'app che si apre. Allergeni e disponibilità possono variare: chiedi al personale.
+      </p>
     </section>
   </main>
 
   <footer>D'Acaja Pancaffè · Grazie per averci scelto</footer>
 
-  
+
   <div class="floating-cart" id="floating-cart" aria-hidden="true">
     <button type="button" class="floating-cart-btn" id="floating-cart-btn">
       <span class="floating-cart-info">
